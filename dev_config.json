@@ -1,0 +1,51 @@
+{
+  "user": {
+    "name": "wei",
+    "computer_name": "weideMacBook-Pro",
+    "shell": "zsh",
+    "preferences": {
+      "language": "zh-CN",
+      "editor": "Cursor",
+      "style": "step-by-step, visual, avoid complexity"
+    }
+  },
+  "system": {
+    "os": "macOS (Apple Silicon)",
+    "xcode_clt": "/Library/Developer/CommandLineTools",
+    "homebrew": "4.6.17",
+    "git": "2.51.1",
+    "python": "3.14.0",
+    "pip": "25.2",
+    "nvm": "0.40.3",
+    "node": "v22.20.0",
+    "npm": "10.9.3"
+  },
+  "mirrors": {
+    "homebrew": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/",
+    "bottle": "https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles",
+    "npm": "https://registry.npmmirror.com",
+    "node_mirror": "https://npmmirror.com/mirrors/node"
+  },
+  "paths": {
+    "homebrew_prefix": "/opt/homebrew",
+    "nvm_dir": "~/.nvm",
+    "rc_file": "~/.zshrc",
+    "project_dir": "/Users/wei/kaifaapp"
+  },
+  "project": {
+    "name": "kaifaapp",
+    "repository": "https://github.com/xw1031278943-jpg/cursor-ai-demo",
+    "main_files": [
+      "index.js",
+      "package.json",
+      ".gitignore",
+      "README.md"
+    ],
+    "npm_init": "npm init -y",
+    "hello_test": "console.log('Hello from Node!')"
+  },
+  "remarks": {
+    "setup_completed": true,
+    "next_suggestion": "以后如果更换环境或加新依赖，只需更新此文件，我就能自动识别你的开发状态。"
+  }
+}
